@@ -1,4 +1,48 @@
-<<<<<<< HEAD
+# BookIt – Aplikacja do rezerwacji wizyt online
+
+## 1. Opis projektu
+
+BookIt to aplikacja webowa służąca do obsługi rezerwacji wizyt online. Umożliwia klientom przeglądanie dostępnych usług, sprawdzanie wolnych terminów oraz rezerwowanie wizyt bez konieczności kontaktowania się telefonicznie z firmą.
+
+Aplikacja skierowana jest przede wszystkim do małych firm usługowych, takich jak salony fryzjerskie i barbershopy.
+
+## 2. Problem biznesowy
+
+Małe firmy usługowe często przyjmują rezerwacje telefonicznie lub za pośrednictwem wiadomości. Takie rozwiązanie utrudnia zarządzanie grafikiem, zajmuje czas pracownikom i zwiększa ryzyko pomyłek oraz podwójnych rezerwacji.
+
+BookIt ma na celu uproszczenie tego procesu poprzez przeniesienie rezerwacji do jednej aplikacji internetowej.
+
+## 3. Użytkownicy aplikacji
+
+- **Klienci** – mogą przeglądać dostępne usługi, sprawdzać wolne terminy i samodzielnie rezerwować wizyty.
+- **Administratorzy** – mogą przeglądać listę rezerwacji, zarządzać wizytami i anulować nieaktualne rezerwacje.
+
+## 4. Główne funkcjonalności – MVP
+
+Pierwsza wersja aplikacji (Minimum Viable Product) zakłada realizację następujących funkcjonalności:
+
+1. Wyświetlanie listy dostępnych usług wraz z cenami i przewidywanym czasem trwania.
+2. Możliwość wyboru dnia i sprawdzania dostępnych terminów.
+3. Rezerwowanie wizyt za pomocą formularza z zapisem danych klienta.
+4. Blokowanie zajętych terminów w celu uniknięcia podwójnych rezerwacji.
+5. Wyświetlanie potwierdzenia utworzenia rezerwacji.
+6. Panel administratora umożliwiający przeglądanie wizyt i anulowanie rezerwacji.
+
+## 5. Planowany rozwój aplikacji
+
+W kolejnych etapach projektu przewidziane są dodatkowe funkcjonalności:
+
+- Zarządzanie listą usług i ich cenami.
+- Responsywny interfejs dostosowany do urządzeń mobilnych.
+
+## 6. Cel projektu
+
+Celem projektu jest stworzenie prostej i intuicyjnej aplikacji, która usprawni proces umawiania wizyt, ułatwi klientom dostęp do usług oraz pozwoli małym firmom lepiej zarządzać rezerwacjami.
+
+Projekt realizowany jest z wykorzystaniem metodyki Scrum, z podziałem prac na sprinty i zarządzaniem zadaniami w Jira.
+
+
+
 # BookIt
 
 Pierwsza wersja aplikacji do rezerwacji usług online – Sprint 1.
@@ -38,5 +82,5 @@ Przykładowe ceny i czasy nie są rzeczywistą ofertą. Rezerwacja stolika koszt
 4. Wyszukaj nieistniejącą usługę i sprawdź komunikat.
 5. Zmniejsz szerokość okna – karty powinny wyświetlać się jedna pod drugą.
 =======
-# BookIt
->>>>>>> 68f4a717d75929547b49e803a3e2bbebb5f81e26
+
+
