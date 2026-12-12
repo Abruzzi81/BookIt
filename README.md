@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BookIt
 
 Pierwsza wersja aplikacji do rezerwacji usług online – Sprint 1.
@@ -36,3 +37,6 @@ Przykładowe ceny i czasy nie są rzeczywistą ofertą. Rezerwacja stolika koszt
 3. Wyszukaj „barber”, a następnie wyświetl wszystkie usługi.
 4. Wyszukaj nieistniejącą usługę i sprawdź komunikat.
 5. Zmniejsz szerokość okna – karty powinny wyświetlać się jedna pod drugą.
+=======
+# BookIt
+>>>>>>> 68f4a717d75929547b49e803a3e2bbebb5f81e26
