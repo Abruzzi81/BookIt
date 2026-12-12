@@ -82,8 +82,8 @@ Aby zbudować wersję produkcyjną, wykonaj `npm run build`.
 
 ### Lista kontrolna (Sprint 1)
 
-- [ ] Aplikacja uruchamia się poprawnie i wyświetla trzy karty usług.
-- [ ] Każda karta zawiera poprawną nazwę, cenę i czas trwania.
-- [ ] Wyszukanie frazy „barber” filtruje listę, a wyczyszczenie pola przywraca wszystkie usługi.
-- [ ] Wyszukanie nieistniejącej usługi wyświetla stosowny komunikat.
-- [ ] Po zmniejszeniu szerokości okna karty układają się jedna pod drugą.
+1. Aplikacja uruchamia się poprawnie i wyświetla trzy karty usług.
+2. Każda karta zawiera poprawną nazwę, cenę i czas trwania.
+3. Wyszukanie frazy „barber” filtruje listę, a wyczyszczenie pola przywraca wszystkie usługi.
+4. Wyszukanie nieistniejącej usługi wyświetla stosowny komunikat.
+5. Po zmniejszeniu szerokości okna karty układają się jedna pod drugą.
